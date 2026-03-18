@@ -1,0 +1,5 @@
+{
+  "name": "iac-terraform-demo",
+  "version": "1.0.0",
+  "description": "Demo Terraform repo with intentional misconfigurations for policy-as-code testing"
+}

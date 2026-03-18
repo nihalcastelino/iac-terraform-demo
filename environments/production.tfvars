@@ -1,0 +1,7 @@
+project_name = "iac-demo"
+environment  = "production"
+aws_region   = "us-east-1"
+vpc_cidr     = "10.1.0.0/16"
+instance_type = "m5.xlarge"
+ami_id       = "ami-0c55b159cbfafe1f0"
+db_password  = "ProdPassword99!"
